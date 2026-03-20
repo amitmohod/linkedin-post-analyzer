@@ -16,7 +16,7 @@ This skill was built for a specific author voice (a product manager who writes i
 
 ## The Evaluation Framework
 
-The framework is inspired by [YouScan's LinkedIn Post Quality Analyzer](https://youscan.io/blog/linkedin-post-quality-analyzer/), trained on 10,000+ high-performing posts. It evaluates 6 dimensions — 5 scored 0–100, plus an AI Generation Risk flag.
+The framework is inspired by deep research and how the online tools evaluate the content, trained on 10,000+ high-performing posts. It evaluates 6 dimensions — 5 scored 0–100, plus an AI Generation Risk flag.
 
 ### Scoring Summary
 
