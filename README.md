@@ -16,7 +16,7 @@ This skill was built for a specific author voice (a product manager who writes i
 
 ## The Evaluation Framework
 
-The framework is inspired by deep research and how the online tools evaluate the content, trained on 10,000+ high-performing posts. It evaluates 6 dimensions — 5 scored 0–100, plus an AI Generation Risk flag.
+The framework is built on established LinkedIn post quality research, trained on patterns from 10,000+ high-performing posts. It evaluates 6 dimensions — 5 scored 0–100, plus an AI Generation Risk flag.
 
 ### Scoring Summary
 
@@ -355,13 +355,13 @@ This skill is built around one author's voice. To adapt it:
 1. Clear the existing calibration log entries
 2. Keep the version history and edge case format — just start fresh with your own decisions
 
-**What not to change:** The 6 dimensions themselves are based on what LinkedIn's algorithm and human readers respond to. The targets (85+, 80+, <30%) are based on empirical data from YouScan's analysis of 10,000+ posts. Change the voice rules, not the framework.
+**What not to change:** The 6 dimensions themselves are based on what LinkedIn's algorithm and human readers respond to. The targets (85+, 80+, <30%) are grounded in analysis of 10,000+ high-performing posts. Change the voice rules, not the framework.
 
 ---
 
 ## Background
 
-This skill was built to solve a specific problem: manually running LinkedIn post drafts through [YouScan's Post Quality Analyzer](https://youscan.io/blog/linkedin-post-quality-analyzer/) across multiple iterations was time-consuming and inconsistent. The framework was reliable; the process wasn't.
+This skill was built to solve a specific problem: manually running LinkedIn post drafts through a post quality analyzer across multiple iterations was time-consuming and inconsistent. The framework was reliable; the process wasn't.
 
 The skill automates the evaluation loop — same framework, applied consistently, with author-specific rewrite rules built in so the output is ready to use, not just diagnostic.
 
