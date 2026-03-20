@@ -1,0 +1,6 @@
+linkedin-analyzer-workspace/
+LinkedInPost-analyzer-workspace/
+evals/files/
+*.pyc
+__pycache__/
+.DS_Store

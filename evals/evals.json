@@ -1,0 +1,23 @@
+{
+  "skill_name": "LinkedInPost-analyzer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can you evaluate this LinkedIn post draft for me?\n\n---\nThe call started at 9am sharp.\n\nSix people on the client side. Our deck was ready.\n\nThirty minutes in, their Head of TA leaned forward. \"We tried a skills-based approach two years ago. Fell apart in three months.\"\n\nThe room shifted.\n\nI didn't defend the platform. I asked what failed.\n\nTurns out: they had the data. They didn't have anyone whose job was to act on it.\n\nWe spent the rest of the call redesigning who owns what — not which tool to buy.\n\nThey signed the next week. But that's not the point.\n\nThe point is: most enterprise deals don't stall because of the product. They stall because the buyer hasn't figured out who's responsible for the outcome yet.\n\nAre you selling to the person who feels the pain, or the person who will own the fix?\n---",
+      "expected_output": "A structured evaluation with scores across all 6 dimensions. Hook Power and Authenticity should score 80+. AI Generation Risk should be flagged if parallel structures or formulaic closers are present. Since this is a strong post, overall should be 80%+, so no full rewrite should be required — only targeted fixes.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Please score this LinkedIn post draft and tell me what to improve:\n\n---\nMost companies say they want to be skills-first. But here's the thing — very few of them actually are.\n\nHere are 3 reasons why skills-based hiring fails:\n\n→ They don't validate skills, they just collect them\n→ They don't connect skills data to decisions\n→ They don't assign ownership of the skills gap\n\nThe real work isn't in buying the right platform. It's in building the right operating model around it.\n\nThat's what separates organizations that transform from ones that just purchase.\n\nWhat's been your biggest challenge in making skills-first work?\n---",
+      "expected_output": "Low scores on Authenticity (due to 'here's the thing', bullet list, 'The real work') and Hook Power (no story, opens with a claim). High AI Generation Risk due to perfect parallel structures. Overall should be below 75%, triggering a full revised draft that replaces the listicle with a story-led structure matching the author's voice.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Check this draft for me before I post it:\n\n---\nI sat across from a CHRO last quarter.\n\nShe'd just come from a board meeting where someone asked: \"Do we have the skills to execute this strategy?\"\n\nShe didn't have an answer.\n\nNot because the data didn't exist somewhere — it did. In performance reviews. In LMS completions. In LinkedIn profiles her team had never thought to look at.\n\nBut none of it was connected. None of it was current. None of it was trusted.\n\nThis is the moment I keep seeing in enterprise conversations. The strategy is ambitious. The skills inventory is blind.\n\nWe're asking leaders to drive with no dashboard.\n\nHow are you building visibility into your workforce skills — and do you actually trust what you're seeing?\n---",
+      "expected_output": "Solid scores on Hook Power and Authenticity. Mid-range on Expert Status (no 'I used to think' moment, no scale signal). Viral Potential is decent due to the closing question but 'This is the moment I keep seeing' is slightly formulaic. AI Generation Risk moderate due to the triple parallel ('None of it was connected. None of it was current. None of it was trusted.'). Overall 75-84% range — may or may not trigger a full rewrite, but should produce clear targeted fixes.",
+      "files": []
+    }
+  ]
+}
